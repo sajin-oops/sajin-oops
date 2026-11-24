@@ -1,5 +1,5 @@
 # 💫 About Me:
-🚀 Completed MSc Data Science | On a mission to become a Data Engineer<br>
+🚀 Data Science Graduate | On a mission to become a Data Engineer<br>
 ⚙️ Python •PostgreSQL • ETL • ML <br>
 🔥 Just started my journey with: PySpark | Airflow | AWS <br>
 💼 Actively seeking Data Engineering. opportunities <br> 
