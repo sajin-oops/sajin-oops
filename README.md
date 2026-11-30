@@ -1,7 +1,7 @@
 # 💫 About Me:
-🚀 Data Science Graduate | On a mission to become a Data Engineer<br>
-⚙️ Python •PostgreSQL • ETL • ML <br>
-🔥 Just started my journey with: PySpark | Airflow | AWS <br>
+
+Data Science graduate on my way to data engineering. I work with Python, PostgreSQL and ETL, and I've just started with PySpark, Airflow and AWS.
+
 💼 Actively seeking Data Engineering. opportunities <br> 
 
 
